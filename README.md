@@ -4,8 +4,6 @@ Engenheiro de dados em evolução, com foco em **Databricks, Azure, PySpark, SQL
 
 Trabalho com dados e tecnologia e venho construindo minha base em engenharia de dados a partir de projetos acadêmicos e prática profissional: ingestão via APIs, modelagem em camadas, bancos NoSQL, orquestração, dashboards e aplicações web completas.
 
-> Uma vida simples é preciosa — e dados bem organizados também.
-
 ## Tecnologias
 
 - **Dados e cloud:** Databricks, Azure Data Factory, Delta Lake, PySpark, SQL, Airflow, MinIO, Trino
@@ -81,7 +79,6 @@ Repositório: https://github.com/danton2000/Algoritmos_Estruturas_Dados
 - Arquitetura de Data Lake em camadas
 - Qualidade, observabilidade e governança de dados
 - Inglês para trabalho em tecnologia
-- Como a Getnet funciona por dentro, área por área
 
 ## Contato
 
